@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lunda-Norte em Foco — informação, actualidade e desenvolvimento. Plataforma independente de informação.">
+  <meta name="theme-color" content="#090909">
+  <title>Lunda-Norte em Foco | Informação e Actualidade</title>
+  <style>
+    :root{--bg:#090909;--panel:#151515;--gold:#d7ad45;--gold2:#f4d47a;--text:#f7f4ed;--muted:#bdb8aa;--line:#393328}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:#0d0d0d;color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    .top{background:#050505;border-bottom:1px solid var(--line);font-size:.82rem;color:var(--muted);padding:8px 0}
+    header{background:#090909;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+    .head{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.04em}.brand img{width:58px;height:58px;object-fit:cover;border-radius:50%;border:2px solid var(--gold)}
+    .brand span{display:block;color:var(--gold);font-size:.72rem;letter-spacing:.16em;font-weight:700}
+    nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;color:#e8e1d0}nav a:hover{color:var(--gold2)}
+    .hero{padding:54px 0 44px;background:radial-gradient(ellipse at 80% 20%,#3a2b0d 0,transparent 40%),linear-gradient(135deg,#090909,#17130b)}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:28px;align-items:center}
+    .eyebrow{color:var(--gold2);font-weight:800;letter-spacing:.18em;font-size:.75rem;text-transform:uppercase}
+    h1{font-size:clamp(2.3rem,6vw,4.7rem);line-height:1.02;margin:12px 0;color:#fff;letter-spacing:-.04em}
+    h1 em{font-style:normal;color:var(--gold)}.hero p{max-width:650px;color:#d4cebf;font-size:1.08rem}
+    .btn{display:inline-block;background:var(--gold);color:#17120a;padding:12px 18px;border-radius:4px;font-weight:800;margin:8px 8px 0 0}.btn.outline{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+    .hero-logo{width:min(100%,310px);display:block;margin:auto;border-radius:50%;border:3px solid var(--gold);box-shadow:0 12px 50px #000}
+    .ticker{background:#bd9131;color:#17120a;font-weight:900;padding:10px 0;font-size:.84rem;letter-spacing:.04em}
+    section{padding:42px 0}.section-title{display:flex;align-items:end;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:22px}
+    h2{font-size:1.55rem;margin:0;color:var(--gold2)}.section-title small{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+    .placeholder{height:150px;background:linear-gradient(135deg,#30250f,#111);display:grid;place-items:center;color:var(--gold);font-size:2rem}
+    .card-body{padding:17px}.tag{font-size:.7rem;color:var(--gold2);font-weight:900;text-transform:uppercase;letter-spacing:.1em}
+    h3{font-size:1.15rem;line-height:1.3;margin:8px 0}.card p{color:var(--muted);font-size:.92rem;margin:0}
+    .notice{border:1px solid #806326;background:#1d180c;color:#e7d7ac;padding:13px 15px;border-radius:6px;font-size:.88rem;margin-top:20px}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.cat{padding:18px;background:#151515;border:1px solid var(--line);border-radius:7px;font-weight:800}.cat span{display:block;color:var(--gold);font-size:.76rem;margin-top:5px;font-weight:500}
+    .about{background:#111;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .about p{max-width:850px;color:#d0c9b9}
+    footer{padding:30px 0;color:var(--muted);font-size:.86rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-logo{width:190px;grid-row:1}.head{align-items:flex-start;flex-direction:column}nav{gap:12px}.grid{grid-template-columns:1fr}.categories{grid-template-columns:repeat(2,1fr)}.hero{padding:36px 0}}
+  </style>
+</head>
+<body>
+  <div class="top"><div class="wrap">PORTAL INDEPENDENTE DE INFORMAÇÃO · ANGOLA</div></div>
+  <header><div class="wrap head">
+    <a class="brand" href="#"><img src="assets/logotipo-lunda-norte-em-foco.png" alt="Logótipo Lunda-Norte em Foco"><div>LUNDA-NORTE<br>EM FOCO<span>INFORMAÇÃO · ACTUALIDADE · DESENVOLVIMENTO</span></div></a>
+    <nav aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#actualidade">Actualidade</a><a href="#instituicoes">Instituições</a><a href="#sociedade">Sociedade</a><a href="#sobre">Sobre</a><a href="#contactos">Contactos</a></nav>
+  </div></header>
+  <main>
+    <section class="hero" id="inicio"><div class="wrap hero-grid">
+      <div><div class="eyebrow">A voz dos acontecimentos</div><h1>LUNDA-NORTE<br><em>EM FOCO</em></h1>
+        <p>Acompanhar os acontecimentos. Informar com responsabilidade. Notícias, reportagens e informação de interesse público sobre a Lunda-Norte e Angola.</p>
+        <a class="btn" href="#actualidade">Explorar actualidade</a><a class="btn outline" href="#sobre">Conhecer o projecto</a>
+      </div>
+      <img class="hero-logo" src="assets/logotipo-lunda-norte-em-foco.png" alt="Emblema do portal Lunda-Norte em Foco">
+    </div></section>
+    <div class="ticker"><div class="wrap">LUNDA-NORTE EM FOCO &nbsp; • &nbsp; INFORMAÇÃO COM RESPONSABILIDADE &nbsp; • &nbsp; ACTUALIDADE PROVINCIAL E NACIONAL</div></div>
+    <section id="actualidade"><div class="wrap">
+      <div class="section-title"><h2>Últimas actualidades</h2><small>Espaço para notícias verificadas</small></div>
+      <div class="grid">
+        <article class="card"><div class="placeholder">✦</div><div class="card-body"><div class="tag">Instituições</div><h3>Espaço para notícia institucional</h3><p>Publique aqui informações confirmadas sobre actividades e comunicados de instituições públicas.</p></div></article>
+        <article class="card"><div class="placeholder">◈</div><div class="card-body"><div class="tag">Municípios</div><h3>O que acontece nos municípios</h3><p>Notícias, iniciativas locais, serviços públicos e acontecimentos comunitários.</p></div></article>
+        <article class="card"><div class="placeholder">◎</div><div class="card-body"><div class="tag">Sociedade</div><h3>Comunidade, educação e saúde</h3><p>Reportagens de interesse público sobre a vida das comunidades da província.</p></div></article>
+      </div>
+      <div class="notice"><strong>Nota editorial:</strong> estes são espaços demonstrativos, não notícias reais. Substitua-os por conteúdos apurados, datados e atribuídos a fontes identificáveis antes da publicação.</div>
+    </div></section>
+    <section id="instituicoes"><div class="wrap"><div class="section-title"><h2>Temas em destaque</h2><small>Conteúdos organizados por categoria</small></div>
+      <div class="categories">
+        <a class="cat" href="#actualidade">Governo Provincial<span>Comunicados e actividades</span></a>
+        <a class="cat" href="#actualidade">Administrações<span>Informação municipal</span></a>
+        <a class="cat" href="#actualidade">Política<span>Partidos e cidadania</span></a>
+        <a class="cat" href="#sociedade">Educação<span>Escolas e formação</span></a>
+        <a class="cat" href="#sociedade">Saúde<span>Serviços e campanhas</span></a>
+        <a class="cat" href="#sociedade">Economia<span>Iniciativas e desenvolvimento</span></a>
+        <a class="cat" href="#sociedade">Cultura<span>Identidade e tradições</span></a>
+        <a class="cat" href="#sociedade">Desporto<span>Actividades desportivas</span></a>
+      </div>
+    </div></section>
+    <section class="about" id="sobre"><div class="wrap"><div class="section-title"><h2>Sobre o Lunda-Norte em Foco</h2></div>
+      <p>O Lunda-Norte em Foco é um projecto independente de comunicação e divulgação de informação de interesse público. Pretende acompanhar acontecimentos da província da Lunda-Norte e de Angola, dando espaço a instituições, comunidades, iniciativas sociais, cultura, educação, saúde, desporto e cidadania.</p>
+      <p>O portal não representa oficialmente o Governo Provincial, qualquer Administração Municipal ou partido político. A divulgação de actividades institucionais ou partidárias não significa vínculo ou endosso.</p>
+    </div></section>
+    <section id="sociedade"><div class="wrap"><div class="section-title"><h2>Reportagens e multimédia</h2><small>Fotografias, vídeos e entrevistas</small></div><p style="color:#c9c1b0">Esta área poderá receber galerias fotográficas, vídeos de actividades, entrevistas e reportagens de campo.</p></div></section>
+    <section id="contactos"><div class="wrap"><div class="section-title"><h2>Contactos e colaboração</h2></div>
+      <p style="color:#c9c1b0">Para enviar sugestões de pauta, comunicados ou pedidos de correcção, contacte a equipa editorial:</p>
+      <p><strong>Email:</strong> <em>adicione aqui o endereço oficial do projecto</em><br><strong>Facebook:</strong> <em>adicione aqui o endereço da página</em></p>
+    </div></section>
+  </main>
+  <footer><div class="wrap foot"><div>© <span id="year"></span> Lunda-Norte em Foco. Todos os direitos reservados.</div><div>Informar com rigor, respeito e responsabilidade.</div></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
